@@ -1,0 +1,52 @@
+149. Printing statistics.
+
+=== tt_um_rejunity_vga_test01 ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     3381        - wires
+     3416        - wire bits
+      269        - public wires
+      304        - public wire bits
+        8        - ports
+       43        - port bits
+     3397 7.26E+04 cells
+      135 2.37E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       39  856.128   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       14  338.061   gf180mcu_fd_sc_mcu7t5v0__and4_1
+       23  504.896   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      239  4.2E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       27  651.974   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        2   61.466   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       80 1.58E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        8   105.37   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      191 1.68E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      204  1.3E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       15   493.92   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      707 7.76E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       93 1.43E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       20  395.136   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      349  4.6E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       81  1422.49   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        9  197.568   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       56 1.23E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      233 4.09E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       13  342.451   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       70  1536.64   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       22  531.238   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       19  500.506   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        3   98.784   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       58 1.02E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       29  636.608   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        4   105.37   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tieh
+      137 3.91E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       49 2.58E+03   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+      369 9.72E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       90 4.54E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_rejunity_vga_test01': 72575.507200
+     of which used for sequential elements: 12986.803200 (17.89%)
+
