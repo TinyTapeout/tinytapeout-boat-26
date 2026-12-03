@@ -1,0 +1,9 @@
+{
+  "app": "custom_gds action",
+  "repo": "https://github.com/mattvenn/gf-r2r-dac",
+  "commit": "1c5c8ddec54fc4e70ce03a19510d4d7461b919e9",
+  "workflow_url": "https://github.com/mattvenn/gf-r2r-dac/actions/runs/47144960043",
+  "project_id": 7265,
+  "sort_id": 1796313859596,
+  "analog": true
+}
