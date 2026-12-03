@@ -1,0 +1,53 @@
+210. Printing statistics.
+
+=== tt_um_kianV_rv32ima_uLinux_SoC ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+    17545        - wires
+    17580        - wire bits
+     2821        - public wires
+     2856        - public wire bits
+        8        - ports
+       43        - port bits
+    17561 4.33E+05 cells
+      325  5707.52   gf180mcu_fd_sc_mcu7t5v0__and2_1
+      112 2.46E+03   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       53 1.28E+03   gf180mcu_fd_sc_mcu7t5v0__and4_1
+      495 1.09E+04   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+     1883 3.31E+04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+      375   9055.2   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+      113 3.47E+03   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+      700 1.38E+04   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       39  513.677   gf180mcu_fd_sc_mcu7t5v0__buf_1
+     1402 1.23E+04   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+     2724 1.73E+05   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+      591 1.95E+04   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      132 9.27E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+     2271 2.49E+04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+      446 6.85E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+      134 2.65E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+     2656  3.5E+04   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+      394  6919.27   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       78 1.71E+03   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+     1191 2.61E+04   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       30   987.84   gf180mcu_fd_sc_mcu7t5v0__oai21_2
+      128 3.37E+03   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+      202 4.43E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+      171 4.13E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       39 1.03E+03   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        3   98.784   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+      443 7.78E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       48 1.05E+03   gf180mcu_fd_sc_mcu7t5v0__or3_1
+       17  447.821   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        4   35.123   gf180mcu_fd_sc_mcu7t5v0__tieh
+       60 1.71E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        6  316.109   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+      261 6.88E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       34 1.72E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_kianV_rv32ima_uLinux_SoC': 432913.196800
+     of which used for sequential elements: 173412.019200 (40.06%)
+
