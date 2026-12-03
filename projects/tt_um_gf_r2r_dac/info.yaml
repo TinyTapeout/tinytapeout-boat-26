@@ -1,9 +1,9 @@
 # Tiny Tapeout project information
 project:
-  title:        "GF R2R DAC"      # Project title
+  title:        "GF R2R DAC + quadrature VCO"      # Project title
   author:       "Matt Venn"      # Your name
   discord:      "mattvenn"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  "8 bit R2R DAC"      # One line description of what your project does
+  description:  "8 bit R2R DAC with sine generator, plus Sylvain Munaut's quadrature VCO with a power enable"      # One line description of what your project does
   language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc
   clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
 
@@ -12,7 +12,7 @@ project:
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
   top_module:  "tt_um_gf_r2r_dac"
-  analog_pins: 1
+  analog_pins: 4
   
   # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
   source_files:        
@@ -21,19 +21,19 @@ project:
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "DAC data 0"
+  ui[1]: "DAC data 1"
+  ui[2]: "DAC data 2"
+  ui[3]: "DAC data 3"
+  ui[4]: "DAC data 4"
+  ui[5]: "DAC data 5"
+  ui[6]: "DAC data 6"
+  ui[7]: "DAC data 7"
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
+  uo[0]: "VCO out_0"
+  uo[1]: "VCO out_270"
+  uo[2]: "DAC sine counter zero"
   uo[3]: ""
   uo[4]: ""
   uo[5]: ""
@@ -41,9 +41,9 @@ pinout:
   uo[7]: ""
 
   # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
+  uio[0]: "DAC external data (1) / sine (0)"
+  uio[1]: "DAC load divider"
+  uio[2]: "VCO enable (1 = on)"
   uio[3]: ""
   uio[4]: ""
   uio[5]: ""
@@ -51,10 +51,10 @@ pinout:
   uio[7]: ""
 
   # Analog pins - you can add more if you use them, up to 8
-  ua[0]: "output"
-  ua[1]: ""
-  ua[2]: ""
-  ua[3]: ""
+  ua[0]: "VCO out_180"
+  ua[1]: "VCO out_90"
+  ua[2]: "VCO ctrl (0 to 3.3 V)"
+  ua[3]: "DAC output"
   ua[4]: ""
   ua[5]: ""
 
