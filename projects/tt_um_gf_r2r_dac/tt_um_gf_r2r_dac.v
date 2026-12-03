@@ -17,6 +17,7 @@ module tt_um_gf_r2r_dac (
 );
     
     wire [7:0] r2r_out;
+    wire       vco_vdd;     // VCO supply, switched by vco_pwr_sw
 
     r2r_dac_control r2r_dac_control(
         .clk(clk),                  // expect a 10M clock
@@ -25,7 +26,7 @@ module tt_um_gf_r2r_dac (
         .load_divider(uio_in[1]),   // load value set on data to the clock divider
         .data(ui_in),               // connect to ui_in[7:0]
         .r2r_out(r2r_out),          // 8 bit out to the R2R DAC
-        .cnt_zero(uo_out[0]),
+        .cnt_zero(uo_out[2]),
         .VDD(VDPWR),
         .VSS(VGND)
         );
@@ -39,13 +40,30 @@ module tt_um_gf_r2r_dac (
         .b5(r2r_out[5]),
         .b6(r2r_out[6]),
         .b7(r2r_out[7]),
-        .out(ua[0]),
+        .out(ua[3]),
         .VGND(VGND)
         );
 
-    // ties for the output enables
-    assign uo_out[1] = VGND;
-    assign uo_out[2] = VGND;
+    // Quadrature VCO by Sylvain Munaut (github.com/smunaut/tt_tnt_gf_vco, ttgf0p3), on its original pins.
+    // Powered through a header switch: uio_in[2] = 1 runs it.
+    vco_pwr_sw vco_pwr_sw(
+        .VDD(VDPWR),
+        .VSS(VGND),
+        .en(uio_in[2]),
+        .vdd_sw(vco_vdd)
+        );
+
+    vco vco(
+        .GND(VGND),
+        .VDD(vco_vdd),
+        .ctrl(ua[2]),
+        .out_0(uo_out[0]),
+        .out_90(ua[1]),
+        .out_180(ua[0]),
+        .out_270(uo_out[1])
+        );
+
+    // ties for the unused outputs and the output enables
     assign uo_out[3] = VGND;
     assign uo_out[4] = VGND;
     assign uo_out[5] = VGND;
