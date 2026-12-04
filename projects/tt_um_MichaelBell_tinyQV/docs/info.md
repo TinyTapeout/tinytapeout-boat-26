@@ -50,17 +50,11 @@ This version also includes Matt Venn's R2R DAC as an additional peripheral
 
 See also [debug docs](debug.md)
 
-### DAC
-
-| Register | Address | Description |
-| -------- | ------- | ----------- |
-| DAC      | 0x80000034 (RW) | Output level from the DAC, range 0-255. |
-
 ### TIME
 
 | Register | Address | Description |
 | -------- | ------- | ----------- |
-| MTIME_DIVIDER | 0x800002C | MTIME counts at clock / (MTIME_DIVIDER + 1).  Bits 0 and 1 are fixed at 1, so multiples of 4MHz are supported. |
+| MTIME_DIVIDER | 0x800002C | MTIME counts at clock / (MTIME_DIVIDER + 1). |
 | MTIME    | 0xFFFFF00 (RW) | Get/set the 1MHz time count |
 | MTIMECMP | 0xFFFFF04 (RW) | Get/set the time to trigger the timer interrupt |
 
@@ -82,16 +76,15 @@ If MTIME is after MTIMECMP (by less than 2^30 microseconds to deal with wrap), t
 | 0               | Disabled   |
 | 1               | GPIO       |
 | 2               | UART       |
-| 3 - 15          | User peripheral 3-15 |
-| 16 - 31         | User byte peripheral 0-15 |
-| 32 - 39         | User peripheral 16-23 |
+| 3 - 13          | User peripheral 3-13 |
+| 16 - 23         | User byte peripheral 0-7 |
 
 | Audio function select | Peripheral |
 | --------------------- | ---------- |
 | 0-3                   | PSRAM B enabled |
 | 4                     | 5 PWL Synth out 7 |
 | 5                     | 4 Pulse Transmitter out 7 |
-| 6                     | ? |
+| 6                     | 8 PRISM out 7 |
 | 7                     | 18 Matt PWM out 7 |
 
 ### UART
