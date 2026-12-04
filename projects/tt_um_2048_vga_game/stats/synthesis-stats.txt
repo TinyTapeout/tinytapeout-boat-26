@@ -1,0 +1,53 @@
+183. Printing statistics.
+
+=== tt_um_2048_vga_game ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     4769        - wires
+     4804        - wire bits
+      655        - public wires
+      690        - public wire bits
+        8        - ports
+       43        - port bits
+     4785 1.13E+05 cells
+      188  3.3E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       38  834.176   gf180mcu_fd_sc_mcu7t5v0__and3_1
+       27  651.974   gf180mcu_fd_sc_mcu7t5v0__and4_1
+      109 2.39E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+      297 5.22E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+      120  2.9E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+       15  460.992   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+      182  3.6E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        6   79.027   gf180mcu_fd_sc_mcu7t5v0__buf_1
+      307  2.7E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      654 4.16E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       44 1.45E+03   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       10  702.464   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+      667 7.32E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+      187 2.87E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+       77 1.52E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      541 7.13E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+      143 2.51E+03   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+       54 1.19E+03   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+      114  2.5E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+      347 6.09E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       56 1.48E+03   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+       15   493.92   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+      142 3.12E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+       56 1.35E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+       57  1.5E+03   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+       83 1.46E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
+       14  307.328   gf180mcu_fd_sc_mcu7t5v0__or3_1
+       19  500.506   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        8   70.246   gf180mcu_fd_sc_mcu7t5v0__tiel
+       20  570.752   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        5  263.424   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+      160 4.21E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       21 1.06E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_2048_vga_game': 113496.230400
+     of which used for sequential elements: 41634.163200 (36.68%)
+
