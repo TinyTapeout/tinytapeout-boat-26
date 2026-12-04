@@ -20,3 +20,11 @@ modules:
       3: 10
       4: 9
       5: 8
+  # Upright (N): the artwork must not be rotated or mirrored
+  - name: 'oscillating_bones'
+    mux_id: 0
+    blk_id: 3
+    width: 1
+    height: 2
+    analog:
+      0: null
