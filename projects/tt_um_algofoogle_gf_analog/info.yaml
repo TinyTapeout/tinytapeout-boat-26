@@ -1,0 +1,66 @@
+# Tiny Tapeout project information
+project:
+  title:        "algofoogle analog stuff"
+  author:       "algofoogle (Anton Maurovic)"
+  discord:      "algofoogle"
+  description:  "Some analog and custom layout experiments in gf180mcuD for ttgf0p3 (the TT GF 1st analog experimental shuttle)"
+  language:     "Analog" # other examples include Verilog, Amaranth, VHDL, etc
+  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+
+  # How many tiles your design occupies? A single tile is about 340x160 uM.
+  tiles: "1x2"          # Valid values for analog projects: 1x2, 2x2, 3x2, 4x2
+
+  # How many analog pins does your project use?
+  analog_pins: 4        # Valid values: 0 to 6
+  uses_vapwr: false     # Set to true if your project uses the second analog power supply (VAPWR) in addition to VDPWR (3.3V)
+
+  # Your top module name must start with "tt_um_". Make it unique by including your github username:
+  top_module:  "tt_um_algofoogle_gf_analog"
+
+  # List your project's source files here. Source files must be in ./src and you must list each source file separately, one per line:
+  source_files:        
+    - "project.v"
+
+# The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
+# This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
+pinout:
+  # Inputs
+  ui[0]: "dac_d0"
+  ui[1]: "dac_d1"
+  ui[2]: "dac_d2"
+  ui[3]: "dac_load"
+  ui[4]: "dac_shift"
+  ui[5]: "vco_disable"
+  ui[6]: "test_mode"
+  ui[7]: "vga_mode"
+
+  # Outputs -- Tiny VGA PMOD:
+  uo[0]: "R1"
+  uo[1]: "G1"
+  uo[2]: "B1"
+  uo[3]: "VSync"
+  uo[4]: "R0"
+  uo[5]: "G0"
+  uo[6]: "B0"
+  uo[7]: "HSync"
+
+  # Bidirectional pins
+  uio[0]: "avo[0]"
+  uio[1]: "avo[1]"
+  uio[2]: "avo[4]"
+  uio[3]: "avo[5]"
+  uio[4]: "dvo[0]"
+  uio[5]: "dvo[1]"
+  uio[6]: "dvo[4]"
+  uio[7]: "dvo[5]"
+
+  # Analog pins - make sure to also set "analog_pins" above, else the pins won't be connected
+  ua[0]: "ana_vco_vin"
+  ua[1]: "ana_vco_out"
+  ua[2]: "dac_vco_vin"
+  ua[3]: "dac_vco_out"
+  ua[4]: ""
+  ua[5]: ""
+
+# Do not change!
+yaml_version: 6
