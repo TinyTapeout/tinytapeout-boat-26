@@ -1,0 +1,7 @@
+{
+  "FLOW_NAME": "LibreLane",
+  "FLOW_VERSION": "3.1.0.dev8",
+  "PDK": "gf180mcuD",
+  "PDK_SOURCE": "open_pdks",
+  "PDK_VERSION": "2fdf40d5736413bb321c31418462aefc17b919b8"
+}
