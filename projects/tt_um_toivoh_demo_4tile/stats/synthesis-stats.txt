@@ -5,128 +5,109 @@
         +----------Local Count, excluding submodules.
         |        +-Local Area, excluding submodules.
         |        | 
-     9216        - wires
-     9251        - wire bits
-     1278        - public wires
-     1313        - public wire bits
+     9187        - wires
+     9222        - wire bits
+     1326        - public wires
+     1361        - public wire bits
         8        - ports
        43        - port bits
-     9196 2.17E+05 cells
+     9167 2.14E+05 cells
        36 2.61E+03   gf180mcu_fd_sc_mcu7t5v0__addf_1
-      256  4495.77   gf180mcu_fd_sc_mcu7t5v0__and2_1
-       10  197.568   gf180mcu_fd_sc_mcu7t5v0__and2_2
-        3  111.955   gf180mcu_fd_sc_mcu7t5v0__and2_4
-       73  1.6E+03   gf180mcu_fd_sc_mcu7t5v0__and3_1
-        9  217.325   gf180mcu_fd_sc_mcu7t5v0__and3_2
-        3  131.712   gf180mcu_fd_sc_mcu7t5v0__and3_4
-       28  676.122   gf180mcu_fd_sc_mcu7t5v0__and4_1
-        1   28.538   gf180mcu_fd_sc_mcu7t5v0__and4_2
-        2   105.37   gf180mcu_fd_sc_mcu7t5v0__and4_4
-      159 3.49E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
-       19   709.05   gf180mcu_fd_sc_mcu7t5v0__aoi211_2
-        3  237.082   gf180mcu_fd_sc_mcu7t5v0__aoi211_4
-      668 1.17E+04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
-       30  856.128   gf180mcu_fd_sc_mcu7t5v0__aoi21_2
-        6  316.109   gf180mcu_fd_sc_mcu7t5v0__aoi21_4
-       82  1980.07   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+      210 3.69E+03   gf180mcu_fd_sc_mcu7t5v0__and2_1
+        3    59.27   gf180mcu_fd_sc_mcu7t5v0__and2_2
+        1   37.318   gf180mcu_fd_sc_mcu7t5v0__and2_4
+       78 1.71E+03   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        3   72.442   gf180mcu_fd_sc_mcu7t5v0__and3_2
+       32   772.71   gf180mcu_fd_sc_mcu7t5v0__and4_1
+        6  171.226   gf180mcu_fd_sc_mcu7t5v0__and4_2
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__and4_4
+      147 3.23E+03   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+        4  149.274   gf180mcu_fd_sc_mcu7t5v0__aoi211_2
+        4  316.109   gf180mcu_fd_sc_mcu7t5v0__aoi211_4
+      660 1.16E+04   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+       39 1.11E+03   gf180mcu_fd_sc_mcu7t5v0__aoi21_2
+        1   52.685   gf180mcu_fd_sc_mcu7t5v0__aoi21_4
+      101 2.44E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
        10  504.896   gf180mcu_fd_sc_mcu7t5v0__aoi221_2
-       12 1.05E+03   gf180mcu_fd_sc_mcu7t5v0__aoi221_4
-       12  368.794   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
-        3   164.64   gf180mcu_fd_sc_mcu7t5v0__aoi222_2
-        2  206.349   gf180mcu_fd_sc_mcu7t5v0__aoi222_4
-      169 3.34E+03   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
-       10  351.232   gf180mcu_fd_sc_mcu7t5v0__aoi22_2
-        4  280.986   gf180mcu_fd_sc_mcu7t5v0__aoi22_4
-      526 6.93E+03   gf180mcu_fd_sc_mcu7t5v0__buf_1
+        5   439.04   gf180mcu_fd_sc_mcu7t5v0__aoi221_4
+        5  153.664   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+      147  2904.25   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+       14  491.725   gf180mcu_fd_sc_mcu7t5v0__aoi22_2
+        2  140.493   gf180mcu_fd_sc_mcu7t5v0__aoi22_4
+      606 7.98E+03   gf180mcu_fd_sc_mcu7t5v0__buf_1
         1   83.418   gf180mcu_fd_sc_mcu7t5v0__buf_12
-       64 1.12E+03   gf180mcu_fd_sc_mcu7t5v0__buf_2
-        7  153.664   gf180mcu_fd_sc_mcu7t5v0__buf_3
-       35 1.08E+03   gf180mcu_fd_sc_mcu7t5v0__buf_4
-       12  684.902   gf180mcu_fd_sc_mcu7t5v0__buf_8
-        1   13.171   gf180mcu_fd_sc_mcu7t5v0__clkbuf_1
-        1   83.418   gf180mcu_fd_sc_mcu7t5v0__clkbuf_12
-        1   17.562   gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
-        5  153.664   gf180mcu_fd_sc_mcu7t5v0__clkbuf_4
-      362  3178.65   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
-        5   65.856   gf180mcu_fd_sc_mcu7t5v0__clkinv_2
-        1   92.198   gf180mcu_fd_sc_mcu7t5v0__clkinv_20
-        2   35.123   gf180mcu_fd_sc_mcu7t5v0__clkinv_3
-      906 5.77E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
-       12  895.642   gf180mcu_fd_sc_mcu7t5v0__icgtp_4
-       65  570.752   gf180mcu_fd_sc_mcu7t5v0__inv_1
+       46  807.834   gf180mcu_fd_sc_mcu7t5v0__buf_2
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__buf_3
+        9  276.595   gf180mcu_fd_sc_mcu7t5v0__buf_4
+        6  342.451   gf180mcu_fd_sc_mcu7t5v0__buf_8
+        3   52.685   gf180mcu_fd_sc_mcu7t5v0__clkbuf_2
+      369 3.24E+03   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+        2   26.342   gf180mcu_fd_sc_mcu7t5v0__clkinv_2
+      947 6.03E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+       14 1.04E+03   gf180mcu_fd_sc_mcu7t5v0__icgtp_4
+       51  447.821   gf180mcu_fd_sc_mcu7t5v0__inv_1
         1   57.075   gf180mcu_fd_sc_mcu7t5v0__inv_12
         1   74.637   gf180mcu_fd_sc_mcu7t5v0__inv_16
-       10  131.712   gf180mcu_fd_sc_mcu7t5v0__inv_2
-        1   92.198   gf180mcu_fd_sc_mcu7t5v0__inv_20
-        3   52.685   gf180mcu_fd_sc_mcu7t5v0__inv_3
-        2   79.027   gf180mcu_fd_sc_mcu7t5v0__inv_8
-      304    1E+04   gf180mcu_fd_sc_mcu7t5v0__mux2_2
-       15  625.632   gf180mcu_fd_sc_mcu7t5v0__mux2_4
-       22 1.55E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
-        6  447.821   gf180mcu_fd_sc_mcu7t5v0__mux4_2
-     1467 1.61E+04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
-       18  355.622   gf180mcu_fd_sc_mcu7t5v0__nand2_2
+        6   79.027   gf180mcu_fd_sc_mcu7t5v0__inv_2
+        4   70.246   gf180mcu_fd_sc_mcu7t5v0__inv_3
+        2   43.904   gf180mcu_fd_sc_mcu7t5v0__inv_4
+        4  158.054   gf180mcu_fd_sc_mcu7t5v0__inv_8
+      353 1.16E+04   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+       28 1.97E+03   gf180mcu_fd_sc_mcu7t5v0__mux4_1
+        2  149.274   gf180mcu_fd_sc_mcu7t5v0__mux4_2
+     1428 1.57E+04   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+        6  118.541   gf180mcu_fd_sc_mcu7t5v0__nand2_2
         2   70.246   gf180mcu_fd_sc_mcu7t5v0__nand2_4
-      315 4.84E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
-        7  199.763   gf180mcu_fd_sc_mcu7t5v0__nand3_2
-        2   114.15   gf180mcu_fd_sc_mcu7t5v0__nand3_4
-       71  1.4E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
-        2   70.246   gf180mcu_fd_sc_mcu7t5v0__nand4_2
-        4  280.986   gf180mcu_fd_sc_mcu7t5v0__nand4_4
-      824 1.09E+04   gf180mcu_fd_sc_mcu7t5v0__nor2_1
-       19  417.088   gf180mcu_fd_sc_mcu7t5v0__nor2_2
-        7  276.595   gf180mcu_fd_sc_mcu7t5v0__nor2_4
-      183 3.21E+03   gf180mcu_fd_sc_mcu7t5v0__nor3_1
-       11  338.061   gf180mcu_fd_sc_mcu7t5v0__nor3_2
-        2   114.15   gf180mcu_fd_sc_mcu7t5v0__nor3_4
-       53 1.16E+03   gf180mcu_fd_sc_mcu7t5v0__nor4_1
-        6  237.082   gf180mcu_fd_sc_mcu7t5v0__nor4_2
-        3  243.667   gf180mcu_fd_sc_mcu7t5v0__nor4_4
-      202 4.43E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
-       11   434.65   gf180mcu_fd_sc_mcu7t5v0__oai211_2
+      283 4.35E+03   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        4   114.15   gf180mcu_fd_sc_mcu7t5v0__nand3_2
+       73 1.44E+03   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+        4  140.493   gf180mcu_fd_sc_mcu7t5v0__nand4_2
+        3  210.739   gf180mcu_fd_sc_mcu7t5v0__nand4_4
+      908  1.2E+04   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__nor2_2
+        3  118.541   gf180mcu_fd_sc_mcu7t5v0__nor2_4
+      166 2.92E+03   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        4  122.931   gf180mcu_fd_sc_mcu7t5v0__nor3_2
+       59  1.3E+03   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+        4  158.054   gf180mcu_fd_sc_mcu7t5v0__nor4_2
+        1   81.222   gf180mcu_fd_sc_mcu7t5v0__nor4_4
+      206 4.52E+03   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+        7  276.595   gf180mcu_fd_sc_mcu7t5v0__oai211_2
         1   72.442   gf180mcu_fd_sc_mcu7t5v0__oai211_4
-      741  1.3E+04   gf180mcu_fd_sc_mcu7t5v0__oai21_1
-       16  526.848   gf180mcu_fd_sc_mcu7t5v0__oai21_2
-        5  296.352   gf180mcu_fd_sc_mcu7t5v0__oai21_4
-       46  1211.75   gf180mcu_fd_sc_mcu7t5v0__oai221_1
-        7  353.427   gf180mcu_fd_sc_mcu7t5v0__oai221_2
-        1   94.394   gf180mcu_fd_sc_mcu7t5v0__oai221_4
-        1   32.928   gf180mcu_fd_sc_mcu7t5v0__oai222_1
-        1    59.27   gf180mcu_fd_sc_mcu7t5v0__oai222_2
-       68 1.49E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
-       10  417.088   gf180mcu_fd_sc_mcu7t5v0__oai22_2
-       92 2.22E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
-       12  500.506   gf180mcu_fd_sc_mcu7t5v0__oai31_2
-        5   384.16   gf180mcu_fd_sc_mcu7t5v0__oai31_4
-       36  948.326   gf180mcu_fd_sc_mcu7t5v0__oai32_1
-        5  252.448   gf180mcu_fd_sc_mcu7t5v0__oai32_2
-        2  188.787   gf180mcu_fd_sc_mcu7t5v0__oai32_4
-        4  131.712   gf180mcu_fd_sc_mcu7t5v0__oai33_1
+      724 1.27E+04   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+       13  428.064   gf180mcu_fd_sc_mcu7t5v0__oai21_2
+        4  237.082   gf180mcu_fd_sc_mcu7t5v0__oai21_4
+       63 1.66E+03   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        6  302.938   gf180mcu_fd_sc_mcu7t5v0__oai221_2
+        4  131.712   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       76 1.67E+03   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        2   83.418   gf180mcu_fd_sc_mcu7t5v0__oai22_2
+      115 2.78E+03   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        7  291.962   gf180mcu_fd_sc_mcu7t5v0__oai31_2
+        4  307.328   gf180mcu_fd_sc_mcu7t5v0__oai31_4
+       24  632.218   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+        4  201.958   gf180mcu_fd_sc_mcu7t5v0__oai32_2
+        3  283.181   gf180mcu_fd_sc_mcu7t5v0__oai32_4
+        7  230.496   gf180mcu_fd_sc_mcu7t5v0__oai33_1
         1  111.955   gf180mcu_fd_sc_mcu7t5v0__oai33_4
-      154  2.7E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
-       15   329.28   gf180mcu_fd_sc_mcu7t5v0__or2_2
-        2   79.027   gf180mcu_fd_sc_mcu7t5v0__or2_4
+      157 2.76E+03   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        5   109.76   gf180mcu_fd_sc_mcu7t5v0__or2_2
+        1   39.514   gf180mcu_fd_sc_mcu7t5v0__or2_4
        40   878.08   gf180mcu_fd_sc_mcu7t5v0__or3_1
         8  210.739   gf180mcu_fd_sc_mcu7t5v0__or3_2
-        3  144.883   gf180mcu_fd_sc_mcu7t5v0__or3_4
-       18  474.163   gf180mcu_fd_sc_mcu7t5v0__or4_1
-        3   92.198   gf180mcu_fd_sc_mcu7t5v0__or4_2
-        1   57.075   gf180mcu_fd_sc_mcu7t5v0__or4_4
+       25   658.56   gf180mcu_fd_sc_mcu7t5v0__or4_1
+        6  184.397   gf180mcu_fd_sc_mcu7t5v0__or4_2
         1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
-       34  298.547   gf180mcu_fd_sc_mcu7t5v0__tiel
-       62 1.77E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+       36  316.109   gf180mcu_fd_sc_mcu7t5v0__tiel
+       85 2.43E+03   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
         7  261.229   gf180mcu_fd_sc_mcu7t5v0__xnor2_2
-        8  368.794   gf180mcu_fd_sc_mcu7t5v0__xnor2_4
-       25  1317.12   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
-        3  184.397   gf180mcu_fd_sc_mcu7t5v0__xnor3_2
-        1   70.246   gf180mcu_fd_sc_mcu7t5v0__xnor3_4
-      422 1.11E+04   gf180mcu_fd_sc_mcu7t5v0__xor2_1
-       40 1.58E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_2
-       21 1.01E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_4
-       62 3.13E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
-       21 1.34E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_2
-        1   72.442   gf180mcu_fd_sc_mcu7t5v0__xor3_4
+       34 1.79E+03   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+        1   61.466   gf180mcu_fd_sc_mcu7t5v0__xnor3_2
+      451 1.19E+04   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       22  869.299   gf180mcu_fd_sc_mcu7t5v0__xor2_2
+       67 3.38E+03   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+       12   763.93   gf180mcu_fd_sc_mcu7t5v0__xor3_2
 
-   Chip area for module '\tt_um_toivoh_demo_4tile': 216683.801600
-     of which used for sequential elements: 57676.684800 (26.62%)
+   Chip area for module '\tt_um_toivoh_demo_4tile': 214442.502400
+     of which used for sequential elements: 60286.777600 (28.11%)
 
