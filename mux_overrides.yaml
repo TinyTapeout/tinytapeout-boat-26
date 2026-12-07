@@ -26,3 +26,16 @@ tt:
         21: 1400500
   huge_modules: 
     mux_id: [ 2, 6, 5, 9, 13, 11, 12 ]
+  logo:
+    tt_logo_corner_tr: null
+    tt_logo_corner_boat:
+      width: 220000
+      height: 220000
+      x: { anchor: 'die.right', align: 'right', offset: -26000 }
+      y: { anchor: 'die.top', align: 'top', offset: -26000 }
+    # Artwork in the unused tile below tt_um_factory_test
+    tt_art_boat_slot:
+      width: 356000
+      height: 160000
+      x: { anchor: 'die.left', offset: 1559600 }
+      y: { anchor: 'die.bottom', offset: 1983880 }
