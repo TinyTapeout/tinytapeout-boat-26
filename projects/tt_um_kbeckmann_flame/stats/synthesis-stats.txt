@@ -1,0 +1,51 @@
+143. Printing statistics.
+
+=== tt_um_kbeckmann_flame ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1056        - wires
+     1091        - wire bits
+      177        - public wires
+      212        - public wire bits
+        8        - ports
+       43        - port bits
+     1072 2.66E+04 cells
+       52  913.203   gf180mcu_fd_sc_mcu7t5v0__and2_1
+       20   439.04   gf180mcu_fd_sc_mcu7t5v0__and3_1
+        7   169.03   gf180mcu_fd_sc_mcu7t5v0__and4_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__aoi211_1
+       94  1650.79   gf180mcu_fd_sc_mcu7t5v0__aoi21_1
+        6  144.883   gf180mcu_fd_sc_mcu7t5v0__aoi221_1
+        1   30.733   gf180mcu_fd_sc_mcu7t5v0__aoi222_1
+       11  217.325   gf180mcu_fd_sc_mcu7t5v0__aoi22_1
+        3   39.514   gf180mcu_fd_sc_mcu7t5v0__buf_1
+       80  702.464   gf180mcu_fd_sc_mcu7t5v0__clkinv_1
+      169 1.08E+04   gf180mcu_fd_sc_mcu7t5v0__dffq_1
+        6  197.568   gf180mcu_fd_sc_mcu7t5v0__mux2_2
+      131 1.44E+03   gf180mcu_fd_sc_mcu7t5v0__nand2_1
+       28  430.259   gf180mcu_fd_sc_mcu7t5v0__nand3_1
+        3    59.27   gf180mcu_fd_sc_mcu7t5v0__nand4_1
+      134 1.76E+03   gf180mcu_fd_sc_mcu7t5v0__nor2_1
+       45  790.272   gf180mcu_fd_sc_mcu7t5v0__nor3_1
+        4   87.808   gf180mcu_fd_sc_mcu7t5v0__nor4_1
+       11  241.472   gf180mcu_fd_sc_mcu7t5v0__oai211_1
+       76 1.33E+03   gf180mcu_fd_sc_mcu7t5v0__oai21_1
+        2   52.685   gf180mcu_fd_sc_mcu7t5v0__oai221_1
+        2   65.856   gf180mcu_fd_sc_mcu7t5v0__oai222_1
+       12  263.424   gf180mcu_fd_sc_mcu7t5v0__oai22_1
+        2   48.294   gf180mcu_fd_sc_mcu7t5v0__oai31_1
+        7  184.397   gf180mcu_fd_sc_mcu7t5v0__oai32_1
+       14  245.862   gf180mcu_fd_sc_mcu7t5v0__or2_1
+        3   65.856   gf180mcu_fd_sc_mcu7t5v0__or3_1
+        1    8.781   gf180mcu_fd_sc_mcu7t5v0__tieh
+       14  122.931   gf180mcu_fd_sc_mcu7t5v0__tiel
+       29   827.59   gf180mcu_fd_sc_mcu7t5v0__xnor2_1
+        3  158.054   gf180mcu_fd_sc_mcu7t5v0__xnor3_1
+       81 2.13E+03   gf180mcu_fd_sc_mcu7t5v0__xor2_1
+       18  908.813   gf180mcu_fd_sc_mcu7t5v0__xor3_1
+
+   Chip area for module '\tt_um_kbeckmann_flame': 26561.920000
+     of which used for sequential elements: 10758.675200 (40.50%)
+
