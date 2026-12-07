@@ -28,3 +28,78 @@ modules:
     height: 2
     analog:
       0: null
+  # Lock mosbius to get a pin mapping that makes more sense
+  - name: 'tnt_mosbius'
+    blk_id: 6
+    mux_id: 14
+    width: 3
+    height: 2
+    pg_vaa: true
+    analog:
+      0: 0
+      1: 1
+      2: 2
+      3: 3
+      4: 4
+      5: 5
+  # Need to lock them to find valid placement solution
+  - name: 'cw_testbuffer'
+    x: 0
+    y: 5
+    width: 1
+    height: 2
+    pg_vaa: true
+    analog:
+      0: null
+      1: null
+      2: null
+  - name: 'gf_r2r_dac'
+    analog:
+      0: null
+      1: null
+      2: null
+      3: null
+    x: 0
+    y: 8
+    width: 1
+    height: 2
+  - name: 'algofoogle_gf_analog'
+    x: 7
+    y: 14
+    width: 1
+    height: 2
+    analog:
+      0: null
+      1: null
+      2: null
+      3: null
+  - name: 'baal86_openschnapp'
+    x: 1
+    y: 5
+    width: 1
+    height: 2
+    analog:
+      0: null
+      1: null
+  - name: 'LPCAS_TTGF0P3_TP1'
+    x: 1
+    y: 8
+    width: 1
+    height: 2
+    pg_vaa: true
+    analog:
+      0: null
+      1: null
+      2: null
+      3: null
+  - name: 'odgrip_polywave'
+    x: 4
+    y: 3
+    width: 1
+    height: 2
+    pg_vaa: true
+    analog:
+      0: null
+      1: null
+      2: null
+      3: null
